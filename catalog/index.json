@@ -66,8 +66,8 @@
         "Internet solo para sincronizar hábitos con la dirección de GroWup que conectes"
       ],
       "release": {
-        "versionCode": 1025,
-        "versionName": "0.1.25",
+        "versionCode": 1026,
+        "versionName": "0.1.26",
         "minSdk": 26,
         "architectures": [
           "arm64-v8a",
@@ -75,11 +75,11 @@
           "x86",
           "x86_64"
         ],
-        "url": "https://willianchavez.github.io/winali-downloads/apps/focus/0.1.25/focus.apk",
+        "url": "https://willianchavez.github.io/winali-downloads/apps/focus/0.1.26/focus.apk",
         "size": 2156953,
-        "sha256": "518d2cd84d7167327814d6c44113fc66ad2990bcff226306e226291a0ae024c9",
+        "sha256": "5b6c78883c630112dd8b65e6a3d832c478ed42e30c7097265a700b03370f6962",
         "certificateSha256": "07de6d42b81a25759173f18484cbd800c4b2fe63914a4acd9d7d84ab21f9cadc",
-        "changelog": "# Focus 0.1.25\n\n- En Notas y en la ventana flotante, las notas y los hábitos de GroWup se muestran en una sola lista, cada fila con una etiqueta pequeña (Nota o Hábito)."
+        "changelog": "# Focus 0.1.26\n\n- Las tareas pendientes también aparecen en la misma lista que las notas y los hábitos, con la etiqueta Tarea. Ya no hay un grupo plegable de tareas."
       },
       "locales": {
         "en": {
@@ -283,5 +283,5 @@
       "icon": "https://raw.githubusercontent.com/WillianChavez/winali/main/docs/icons/books-3d.png"
     }
   ],
-  "revision": 98
+  "revision": 99
 }
