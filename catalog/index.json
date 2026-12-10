@@ -98,9 +98,9 @@
     {
       "id": "read",
       "packageName": "io.github.willianchavez.read",
-      "name": "Read",
-      "summary": "Lee, edita y convierte PDF y documentos.",
-      "description": "Abre PDF, Word, Excel, PowerPoint, OpenDocument, texto e imágenes, incluidos .doc, .xls y .ppt. Conserva una copia completa de los adjuntos recibidos para guardarlos y compartirlos. Busca documentos desde Inicio, vuelve a los recientes y continúa en la última página. Edita el texto de un PDF, añade texto e imágenes, anota y firma; une, divide, organiza, comprime y convierte. Escanea documentos con la cámara.",
+      "name": "Docs",
+      "summary": "Lee, edita y convierte PDF y documentos de Office.",
+      "description": "Abre y edita PDF, Word, Excel, PowerPoint, OpenDocument, texto e imágenes, incluidos .doc, .xls y .ppt. Edita el texto de un PDF, anota, firma, tacha información y protégelo con contraseña; une, divide, organiza, comprime y convierte entre formatos. Word con comentarios y cambios con control, Excel con gráficos y celdas combinadas, PowerPoint con formas, tablas y transiciones. Abre y guarda desde Drive u OneDrive con el selector de Android. Escanea con la cámara, busca dentro de los documentos y organízalos con etiquetas. Todo ocurre en el dispositivo, sin cuentas ni anuncios.",
       "category": "Productividad",
       "repository": "https://github.com/WillianChavez/winali",
       "screenshots": [
@@ -113,11 +113,12 @@
       "permissions": [
         "Acceso a todos los archivos (opcional) para listar tus documentos",
         "Cámara al escanear",
-        "Fotos al convertir imágenes"
+        "Fotos al convertir imágenes",
+        "Bloqueo del teléfono (opcional) para proteger documentos privados"
       ],
       "release": {
-        "versionCode": 1005,
-        "versionName": "0.1.5",
+        "versionCode": 2000,
+        "versionName": "0.2.0",
         "minSdk": 26,
         "architectures": [
           "arm64-v8a",
@@ -125,21 +126,22 @@
           "x86",
           "x86_64"
         ],
-        "url": "https://willianchavez.github.io/winali-downloads/apps/read/0.1.5/read.apk",
-        "size": 9530102,
-        "sha256": "6dd4fc2d4597dcae8e6354a10ad3af3d4be2e1e4d4990afb5aa14fdb184c6b8b",
+        "url": "https://willianchavez.github.io/winali-downloads/apps/read/0.2.0/read.apk",
+        "size": 40432796,
+        "sha256": "b9ac48d950df5314739d55956d5b39f628b06231d3ea8497b348996c68d07b34",
         "certificateSha256": "dd6ee4514740d45beab6a092b117c57d5f3e51cde311dcc0c92ac71cb6d78b99",
-        "changelog": "# Read 0.1.5\n\n- Los documentos recibidos de otras apps se conservan completos para volver a abrirlos, guardarlos y compartirlos.\n- Se evita guardar o compartir copias vacías y se muestran los errores de transferencia.\n- Inicio con buscador, acceso a escanear y últimos documentos en Continuar.\n- Los documentos paginados recuerdan la última página abierta.\n- Lector con el nombre del archivo visible y las acciones mejor organizadas.\n- Superficies más limpias en claro y oscuro, mejor separación de documentos y cuadrícula adaptada a letras grandes.\n- Nuevo icono azul y cian con volumen, a juego con la familia de apps."
+        "changelog": "# Docs 0.2.0\n\nLa app pasa a llamarse Docs y ahora también edita documentos de Office.\n\n- Word: formato solo del texto seleccionado, comentarios y respuestas, aceptar o rechazar cambios con control, encabezados y pies por sección, notas al pie, fechas e índice con su valor, formas sueltas y selección de texto sobre la página. Los `.doc` antiguos muestran su formato e imágenes.\n- Excel: gráficos de barras, líneas y circular (verlos y crearlos), tablas con su estilo, más funciones de cálculo, seleccionar y copiar un rango, deshacer y rehacer, combinar y separar celdas, alto de fila, editar fuera de los datos, editar CSV y guardar una copia en `.xls`.\n- PowerPoint: gráficos y SmartArt, fuentes del documento, autoajuste del texto, insertar formas y tablas, transiciones y pasos de animación al presentar, selección y copia del texto, y notas del orador. Los `.ppt` antiguos muestran imágenes, formas y formato de texto.\n- PDF: proteger con contraseña y permisos, tachar información, sellos, comparar, pasar a texto, Markdown o HTML, convertir a Word, Excel y PowerPoint con párrafos, tablas e imágenes, y convertir a PDF/A. Se pueden mover, escalar y borrar las imágenes del PDF, editar texto girado, ver dos páginas en pantallas anchas y reflujo del texto. Los enlaces se abren y se vuelve al punto anterior, y la búsqueda muestra una lista de resultados.\n- Guardado más seguro: se conserva una copia de la versión anterior al sobrescribir y se puede deshacer tras guardar.\n- Nube: abrir y guardar de vuelta documentos de Drive u OneDrive mediante el selector de Android.\n- Archivos: ordenar y agrupar, mover, copiar y duplicar, etiquetas y colecciones, documentos privados con el bloqueo del teléfono, vista previa al mantener pulsado y búsqueda dentro del contenido.\n- Escáner: modos de identificación, recibo y pizarra, quitar sombras y manchas, idiomas de OCR a elegir y firma desde una foto.\n- Más formatos: Markdown, EPUB, HTML, ZIP como carpeta y documentos de OpenDocument con contraseña. Pages, Numbers y Keynote muestran su vista previa.\n- Conversión por lotes y compartir hacia la app desde otras apps.\n- Copias de seguridad, ayuda dentro de la app y consejos del primer uso."
       },
       "locales": {
         "en": {
-          "summary": "Read, edit and convert PDFs and documents.",
-          "description": "Open PDF, Word, Excel, PowerPoint, OpenDocument, text and images, including .doc, .xls and .ppt. Keep a complete copy of received attachments to save and share them. Search documents from Home, reopen recent files and continue on the last page. Edit PDF text, add text and images, annotate and sign; merge, split, organize, compress and convert. Scan documents with the camera.",
+          "summary": "Read, edit and convert PDFs and Office documents.",
+          "description": "Open and edit PDF, Word, Excel, PowerPoint, OpenDocument, text and images, including .doc, .xls and .ppt. Edit PDF text, annotate, sign, redact and protect with a password; merge, split, organize, compress and convert between formats. Word with comments and tracked changes, Excel with charts and merged cells, PowerPoint with shapes, tables and transitions. Open and save from Drive or OneDrive through the Android picker. Scan with the camera, search inside documents and organize them with labels. Everything happens on the device, with no accounts or ads.",
           "category": "Productivity",
           "permissions": [
             "All files access (optional) to list your documents",
             "Camera when scanning",
-            "Photos when converting images"
+            "Photos when converting images",
+            "Phone lock (optional) to protect private documents"
           ]
         }
       },
@@ -283,5 +285,5 @@
       "icon": "https://raw.githubusercontent.com/WillianChavez/winali/main/docs/icons/books-3d.png"
     }
   ],
-  "revision": 101
+  "revision": 103
 }
