@@ -66,8 +66,8 @@
         "Internet solo para sincronizar hábitos con la dirección de GroWup que conectes"
       ],
       "release": {
-        "versionCode": 1027,
-        "versionName": "0.1.27",
+        "versionCode": 1028,
+        "versionName": "0.1.28",
         "minSdk": 26,
         "architectures": [
           "arm64-v8a",
@@ -75,11 +75,11 @@
           "x86",
           "x86_64"
         ],
-        "url": "https://willianchavez.github.io/winali-downloads/apps/focus/0.1.27/focus.apk",
+        "url": "https://willianchavez.github.io/winali-downloads/apps/focus/0.1.28/focus.apk",
         "size": 2156957,
-        "sha256": "392eb8c04d64ee19e8925ab84d7a1779bb8ff5b6dd05c956cf4fa722bdc895b1",
+        "sha256": "9707b107391ce1b595632c7f6beff3e3a9f5d5147d7e43ff184f6d4437230c3b",
         "certificateSha256": "07de6d42b81a25759173f18484cbd800c4b2fe63914a4acd9d7d84ab21f9cadc",
-        "changelog": "# Focus 0.1.27\n\n- Al completar un hábito de GroWup en Notas o en la ventana flotante, desaparece como una tarea y vuelve a aparecer al día siguiente. Su fila usa el mismo diseño que las tareas, sin fondo.\n- Las filas de Notas ya no muestran textos de Pomodoro: solo queda el botón Iniciar (el avance se sigue viendo con un temporizador en curso)."
+        "changelog": "# Focus 0.1.28\n\n- Los hábitos de GroWup en Notas y en la ventana flotante tienen ahora el botón Iniciar: abre una sesión libre con el nombre del hábito como título."
       },
       "locales": {
         "en": {
@@ -283,5 +283,5 @@
       "icon": "https://raw.githubusercontent.com/WillianChavez/winali/main/docs/icons/books-3d.png"
     }
   ],
-  "revision": 100
+  "revision": 101
 }
