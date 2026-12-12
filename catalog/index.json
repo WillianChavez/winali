@@ -51,7 +51,7 @@
       "packageName": "io.github.willianchavez.focus",
       "name": "Focus",
       "summary": "Organiza tus tareas y encuentra tu ritmo.",
-      "description": "Tareas, notas rápidas temporales, subtareas, proyectos, etiquetas, Pomodoros, descansos, calendario y reportes. Los datos se guardan en tu dispositivo; si lo conectas, sincroniza los hábitos de tu cuenta de GroWup.",
+      "description": "Tareas, notas rápidas temporales, subtareas, proyectos, etiquetas, Pomodoros, descansos, calendario y reportes. Los datos se guardan en tu dispositivo; si lo conectas, sincroniza los hábitos y las tareas de objetivos de tu cuenta de GroWup.",
       "category": "Productividad",
       "repository": "https://github.com/WillianChavez/winali",
       "screenshots": [
@@ -63,11 +63,11 @@
       "permissions": [
         "Notificaciones y recordatorios opcionales",
         "Accesos de concentración solo al activarlos",
-        "Internet solo para sincronizar hábitos con la dirección de GroWup que conectes"
+        "Internet solo para sincronizar hábitos y tareas con la dirección de GroWup que conectes"
       ],
       "release": {
-        "versionCode": 1028,
-        "versionName": "0.1.28",
+        "versionCode": 1029,
+        "versionName": "0.1.29",
         "minSdk": 26,
         "architectures": [
           "arm64-v8a",
@@ -75,21 +75,21 @@
           "x86",
           "x86_64"
         ],
-        "url": "https://willianchavez.github.io/winali-downloads/apps/focus/0.1.28/focus.apk",
-        "size": 2156957,
-        "sha256": "9707b107391ce1b595632c7f6beff3e3a9f5d5147d7e43ff184f6d4437230c3b",
+        "url": "https://willianchavez.github.io/winali-downloads/apps/focus/0.1.29/focus.apk",
+        "size": 2173341,
+        "sha256": "5e232415a88d73fd8ad4de415b2888948eceb302f734c9f9570c87b0ee13c148",
         "certificateSha256": "07de6d42b81a25759173f18484cbd800c4b2fe63914a4acd9d7d84ab21f9cadc",
-        "changelog": "# Focus 0.1.28\n\n- Los hábitos de GroWup en Notas y en la ventana flotante tienen ahora el botón Iniciar: abre una sesión libre con el nombre del hábito como título."
+        "changelog": "# Focus 0.1.29\n\n- Las tareas de tus objetivos de GroWup aparecen en Notas y en la ventana flotante, con el nombre del objetivo y el botón Iniciar. Al completarlas aquí quedan completadas en GroWup."
       },
       "locales": {
         "en": {
           "summary": "Organize your tasks and find your rhythm.",
-          "description": "Tasks, temporary quick notes, subtasks, projects, tags, Pomodoros, breaks, calendar and reports. Data is stored on your device; if you connect it, it syncs the habits from your GroWup account.",
+          "description": "Tasks, temporary quick notes, subtasks, projects, tags, Pomodoros, breaks, calendar and reports. Data is stored on your device; if you connect it, it syncs the habits and goal tasks from your GroWup account.",
           "category": "Productivity",
           "permissions": [
             "Optional notifications and reminders",
             "Concentration access only when you enable it",
-            "Internet only to sync habits with the GroWup address you connect"
+            "Internet only to sync habits and tasks with the GroWup address you connect"
           ]
         }
       },
@@ -285,5 +285,5 @@
       "icon": "https://raw.githubusercontent.com/WillianChavez/winali/main/docs/icons/books-3d.png"
     }
   ],
-  "revision": 103
+  "revision": 105
 }
