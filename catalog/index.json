@@ -66,8 +66,8 @@
         "Internet solo para sincronizar hábitos y tareas con la dirección de GroWup que conectes"
       ],
       "release": {
-        "versionCode": 1029,
-        "versionName": "0.1.29",
+        "versionCode": 1030,
+        "versionName": "0.1.30",
         "minSdk": 26,
         "architectures": [
           "arm64-v8a",
@@ -75,11 +75,11 @@
           "x86",
           "x86_64"
         ],
-        "url": "https://willianchavez.github.io/winali-downloads/apps/focus/0.1.29/focus.apk",
-        "size": 2173341,
-        "sha256": "5e232415a88d73fd8ad4de415b2888948eceb302f734c9f9570c87b0ee13c148",
+        "url": "https://willianchavez.github.io/winali-downloads/apps/focus/0.1.30/focus.apk",
+        "size": 2175233,
+        "sha256": "1b943975e49be1f2c35451f2cd03909c93908ee2c0d2524e861422c9d127e101",
         "certificateSha256": "07de6d42b81a25759173f18484cbd800c4b2fe63914a4acd9d7d84ab21f9cadc",
-        "changelog": "# Focus 0.1.29\n\n- Las tareas de tus objetivos de GroWup aparecen en Notas y en la ventana flotante, con el nombre del objetivo y el botón Iniciar. Al completarlas aquí quedan completadas en GroWup."
+        "changelog": "# Focus 0.1.30\n\n- Notas y la ventana flotante separan Hábitos y Tareas en dos grupos que se pueden plegar.\n- De cada objetivo de GroWup solo se muestra la primera tarea pendiente; al completarla aparece la siguiente."
       },
       "locales": {
         "en": {
@@ -285,5 +285,5 @@
       "icon": "https://raw.githubusercontent.com/WillianChavez/winali/main/docs/icons/books-3d.png"
     }
   ],
-  "revision": 105
+  "revision": 106
 }
